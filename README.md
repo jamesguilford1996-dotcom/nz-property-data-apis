@@ -55,3 +55,10 @@ A curated list of New Zealand property and development data sources and free API
 **[DevStack IGC API](https://devstack.co.nz/api/icg)** Watercare Infrastructure Growth Charge calculations. GET request, no key.
 
 **[Stats NZ APIs](https://www.stats.govt.nz/about-us/open-data-api/)** Open data API access to official statistics.
+
+
+## Development finance
+
+**[Development finance comparison calculator](https://devstack.co.nz/calculators/development-finance)** Compare up to three NZ development or construction loan offers on true total cost, establishment fee, capitalised interest and line fees, across a phased drawdown. The lowest headline rate is often not the cheapest loan.
+
+**[DevStack Development Finance API](https://devstack.co.nz/api/dev-finance)** The comparison above as a free JSON endpoint. GET request, no key, no auth, CORS open.
