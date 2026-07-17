@@ -54,6 +54,8 @@ A curated list of New Zealand property and development data sources and free API
 
 **[DevStack IGC API](https://devstack.co.nz/api/icg)** Watercare Infrastructure Growth Charge calculations. GET request, no key.
 
+**[DevStack Quick Feasibility API](https://devstack.co.nz/api/quick-feasibility)** First-pass development feasibility as JSON: margin on cost, residual land value, sensitivity grid and goal-seek. Supports a 3-typology unit mix. GET request, no key, CORS open.
+
 **[Stats NZ APIs](https://www.stats.govt.nz/about-us/open-data-api/)** Open data API access to official statistics.
 
 
@@ -62,3 +64,8 @@ A curated list of New Zealand property and development data sources and free API
 **[Development finance comparison calculator](https://devstack.co.nz/calculators/development-finance)** Compare up to three NZ development or construction loan offers on true total cost, establishment fee, capitalised interest and line fees, across a phased drawdown. The lowest headline rate is often not the cheapest loan.
 
 **[DevStack Development Finance API](https://devstack.co.nz/api/dev-finance)** The comparison above as a free JSON endpoint. GET request, no key, no auth, CORS open.
+
+
+## Feasibility
+
+**[Quick Feasibility Calculator](https://devstack.co.nz/calculators/quick-feasibility)** First-pass NZ development feasibility: unit mix up to 3 typologies, build escalation, margin on cost vs the 20% funder hurdle, goal-seek, tornado sensitivity ranking and residual land value, with a printable one-page feaso report.
