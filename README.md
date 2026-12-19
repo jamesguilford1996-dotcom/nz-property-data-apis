@@ -26,6 +26,8 @@ A curated list of New Zealand property and development data sources and free API
 
 **[Auckland rates explained](https://devstack.co.nz/development-tools/auckland-rates)** How the bill is built, the 2026/2027 changes, and what they mean for holding costs.
 
+**[PropBrief](https://propbrief.nz)** Free address check that pulls the LINZ parcel outline plus district plan zoning and overlays, flood and earthquake-land layers and council rating values where councils publish open data (Christchurch, Wellington, Auckland), each with its source and date. No login. Not a LIM. (Disclosure: added by its maker.)
+
 ## Infrastructure costs (the ones feasibilities miss)
 
 **[Watercare IGC schedule](https://www.watercare.co.nz/builders-and-developers/tools-fees-and-resources/infrastructure-growth-charge)** Infrastructure Growth Charge per dwelling, reviewed every 1 July.
